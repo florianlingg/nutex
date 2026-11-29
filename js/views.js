@@ -500,7 +500,7 @@ window.NUTEX_VIEWS = (() => {
       <div class="overview-screen ov-layout">
         <div class="ov-board">
           <div class="ov-panel-head">
-            <span class="ov-head-scope">${single ? `${single.dept.name} · ${single.employees} employees` : 'Company status'} · ${metrics.tf.label}</span>
+            <span class="ov-head-scope">${single ? `${single.dept.name} · ${single.employees} employees` : 'Company status'}</span>
             <span class="ov-asof">Data as of ${(() => { const [y, mo, d] = S.asOfDate().split('-').map(Number); return `${d} ${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][mo - 1]} ${y}`; })()} · Status ${infoBtn('status')}</span>
           </div>
           ${boardBlock({ n: 1, title: 'AI Readiness', question: `Are the foundations in place?${single ? ' <span class="ov-scope-pill">Company-wide</span>' : ''}`, tiles: [t2, t1], cols: 2 })}
